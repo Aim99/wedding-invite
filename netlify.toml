@@ -1,0 +1,7 @@
+# Netlify configuration (optional)
+[build]
+  # no build command for plain static site
+  publish = "/"
+
+[context.production.environment]
+  # add env vars here if needed

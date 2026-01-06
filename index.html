@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Undangan Pernikahan — Arifuddin & Fifin</title>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Nunito:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="ornament">
+      <!-- simple Islamic ornament (SVG) -->
+      <svg viewBox="0 0 120 30" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#c9b57a"/><stop offset="1" stop-color="#9aa86a"/></linearGradient></defs>
+        <text x="50%" y="60%" text-anchor="middle" font-family="Playfair Display" font-size="12" fill="url(#g)">بِسْمِ ٱللَّٰهِ</text>
+      </svg>
+    </div>
+    <h1>Arifuddin Ahmad <span class="amp">&amp;</span> Fifin Izzatul Maulidiya</h1>
+    <p class="subtitle">Dengan memohon rahmat dan ridho Allah SWT, kami mengundang teman-teman untuk hadir dan mendoakan</p>
+    <div class="cta">
+      <a href="#acara" class="btn">Lihat Acara</a>
+      <a href="#rsvp" class="btn btn-outline">Konfirmasi Kehadiran</a>
+    </div>
+  </header>
+
+  <main>
+    <section id="pasangan" class="card">
+      <h2>Data Mempelai</h2>
+      <div class="grid">
+        <div>
+          <h3>Arifuddin Ahmad</h3>
+          <p>Putra ke-4 dari Bpk Shoheh Ahmad &amp; Ibu Binti Aslihah</p>
+          <p>Ds. Bedahlawak, Kec. Tembelang — Jombang</p>
+        </div>
+        <div>
+          <h3>Fifin Izzatul Maulidiya</h3>
+          <p>Putri kedua dari Bpk H. Umar &amp; Ibu Zulaikah</p>
+          <p>Ds. Nglumber, Kec. Kepohbaru — Bojonegoro</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="acara" class="card">
+      <h2>Rangka Acara</h2>
+      <div class="event">
+        <h3>Acara Ngwedok (Pihak Perempuan)</h3>
+        <ul>
+          <li>Akad Nikah: 10 Februari 2026 • 08:00 WIB</li>
+          <li>Resepsi: 10 Februari 2026 • Rilex (silakan perbarui alamat)</li>
+        </ul>
+        <p><a class="map-link" href="https://maps.app.goo.gl/FbZw8uAYaXya3nQB7" target="_blank" rel="noopener">Buka lokasi sebelah perempuan di Google Maps</a></p>
+
+        <!-- iframe fallback (may or may not embed depending on Maps shortlink) -->
+        <div style="margin-top:10px;">
+          <iframe title="Peta - sebelah perempuan" src="https://maps.google.com/maps?q=https://maps.app.goo.gl/FbZw8uAYaXya3nQB7&output=embed" width="100%" height="260" style="border:0;border-radius:8px;" allowfullscreen="" loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="event">
+        <h3>Acara Ngomah (Pihak Laki‑Laki)</h3>
+        <ul>
+          <li>Akad: 10 Februari 2026 • 08:00 WIB</li>
+          <li>Resepsi: 15 Februari 2026 • Rilex (silakan perbarui alamat)</li>
+        </ul>
+        <p><a class="map-link" href="https://www.google.com/maps/search/?api=1&query=Ds.+Bedahlawak+Tembelang+Jombang" target="_blank" rel="noopener">Buka lokasi sebelah laki-laki di Google Maps</a></p>
+      </div>
+    </section>
+
+    <section id="doa" class="card">
+      <h2>Doa & Harapan</h2>
+      <p>Merupakan kebahagiaan bagi kami apabila teman‑teman berkenan hadir untuk menyaksikan dan memberikan doa restu. Wassalamu’alaikum Warahmatullahi Wabarakatuh.</p>
+    </section>
+
+    <section id="kado" class="card">
+      <h2>Kado</h2>
+      <p>Kehadiran &amp; doa teman‑teman adalah yang utama. Bagi yang ingin memberikan hadiah, dapat melalui transfer ke rekening berikut:</p>
+      <div class="rekening">
+        <p><strong>Bank:</strong> [NAMA BANK]</p>
+        <p><strong>Atas Nama:</strong> [NAMA PENERIMA]</p>
+        <p><strong>Nomor Rekening:</strong> <span id="rekening">REKENING_DI_SINI</span>
+        <button class="copy" data-copy-target="rekening">Salin</button></p>
+      </div>
+      <p>Atau hubungi: <strong id="rsvp-phone">NOMOR_RSVP</strong> (Silakan gantikan dengan nomor yang sebenarnya)</p>
+    </section>
+
+    <section id="rsvp" class="card">
+      <h2>Konfirmasi Kehadiran (RSVP)</h2>
+      <form id="rsvp-form" class="rsvp-form">
+        <label>Nama lengkap
+          <input type="text" id="guest-name" placeholder="Nama Anda" required>
+        </label>
+
+        <label>Hadir?
+          <select id="guest-attend" required>
+            <option value="">Pilih</option>
+            <option value="Hadir">Hadir</option>
+            <option value="Tidak Hadir">Tidak Hadir</option>
+            <option value="Mungkin">Mungkin</option>
+          </select>
+        </label>
+
+        <label>No. HP / WA
+          <input type="tel" id="guest-phone" placeholder="08xxxxxxxxxx" required>
+        </label>
+
+        <label>Pesan / Doa (opsional)
+          <textarea id="guest-note" rows="3" placeholder="Pesan atau doa untuk pengantin"></textarea>
+        </label>
+
+        <p class="hint">Form akan membuka aplikasi email Anda untuk mengirimkan konfirmasi. Jika ingin, Anda juga dapat menghubungi langsung <strong id="display-rsvp-phone">NOMOR_RSVP</strong>.</p>
+
+        <div class="form-actions">
+          <button type="submit" class="btn">Kirim Konfirmasi</button>
+          <button type="button" id="copy-email" class="btn btn-outline">Salin email RSVP</button>
+        </div>
+      </form>
+    </section>
+
+    <section id="catatan" class="card small">
+      <h3>Catatan</h3>
+      <ul>
+        <li>Dress code: Santun / Busana Muslim.</li>
+        <li>Mohon hadir tepat waktu untuk kelancaran acara akad.</li>
+        <li>Silakan perbarui kontak/rek di halaman sebelum publikasi.</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Undangan ini dibuat untuk teman‑teman — Arifuddin &amp; Fifin • 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
